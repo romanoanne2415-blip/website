@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hillary Anne B. Romano</title>
+
+    
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+
+    <style>
+        /*COLORS*/
+        :root {
+            --pink: #ff9ab7;
+            --light-pink: #ffe3ec;
+            --cream: #fff8f2;
+            --violet: #d8b7ff;
+            --dark-pink: #7a2f43;
+        }
+
+        body {
+            background-color: var(--cream);
+            color: var(--dark-pink);
+            font-family: "Poppins", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /*HEADER*/
+        .header {
+            background: linear-gradient(135deg, var(--pink), var(--violet));
+            color: white;
+            padding: 60px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            transition: transform 0.5s ease;
+        }
+
+        .header h1:hover {
+            transform: scale(1.05);
+        }
+
+        .highlight {
+            color: var(--light-pink);
+        }
+
+        /*FLOATING PETAL ANIMATIONS*/
+        .petal {
+            position: absolute;
+            width: 50px;
+            height: 50px;
+            background: var(--light-pink);
+            border-radius: 50%;
+            opacity: 0.7;
+            animation: floatPetal 6s infinite ease-in-out;
+        }
+
+        .petal1 { top: 10px; left: 15%; animation-delay: 0s; }
+        .petal2 { top: 40px; left: 60%; animation-delay: 1s; }
+        .petal3 { top: 20px; left: 80%; animation-delay: 2s; }
+        .petal4 { bottom: 30px; left: 30%; animation-delay: 3s; }
+
+        @keyframes floatPetal {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(180deg); }
+            100% { transform: translateY(0px) rotate(360deg); }
+        }
+
+        /*SECTIONS / CARDS*/
+        .cute-card {
+            background-color: white;
+            border-radius: 20px;
+            padding: 25px;
+            margin-top: 30px;
+            border: 4px solid var(--light-pink);
+            box-shadow: 0 8px 20px rgba(255, 180, 210, 0.4);
+            position: relative;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .cute-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 12px 25px rgba(255, 160, 210, 0.5);
+        }
+
+        /*CUTE CORNER FLOWERS*/
+        .card-flower {
+            width: 20px;
+            height: 20px;
+            background: var(--pink);
+            border-radius: 50%;
+            position: absolute;
+        }
+        .cf1 { top: -10px; left: -10px; }
+        .cf2 { top: -10px; right: -10px; background: var(--violet); }
+        .cf3 { bottom: -10px; left: -10px; background: var(--violet); }
+        .cf4 { bottom: -10px; right: -10px; }
+
+        /*HEADINGS*/
+        h2 {
+            color: var(--pink);
+            font-weight: bold;
+            margin-bottom: 15px;
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+        h2:hover {
+            color: var(--violet);
+            transform: scale(1.05);
+        }
+
+        /*LINKS*/
+        a {
+            color: var(--violet);
+            font-weight: bold;
+            text-decoration: none;
+            transition: color 0.3s ease, letter-spacing 0.3s ease;
+        }
+        a:hover {
+            color: var(--pink);
+            letter-spacing: 1px;
+        }
+
+        /*FOOTER*/
+        footer {
+            background: linear-gradient(135deg, var(--pink), var(--violet));
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        /* Smooth fade-in sections */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 1s forwards;
+        }
+
+        .fade-in.delay-1 { animation-delay: 0.3s; }
+        .fade-in.delay-2 { animation-delay: 0.6s; }
+        .fade-in.delay-3 { animation-delay: 0.9s; }
+
+        @keyframes fadeInUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="w3-center header">
+    <!-- Floating petals -->
+    <div class="petal petal1"></div>
+    <div class="petal petal2"></div>
+    <div class="petal petal3"></div>
+    <div class="petal petal4"></div>
+
+    <h1>Hello, I'm <span class="highlight">Hillary Anne B. Romano</span></h1>
+    <p>BSIT – Cisco Networking</p>
+</header>
+
+<div class="w3-content" style="max-width:900px; padding:20px;">
+
+     <!-- ABOUT -->
+    <div class="cute-card fade-in delay-1">
+        <div class="card-flower cf1"></div>
+        <div class="card-flower cf2"></div>
+        <div class="card-flower cf3"></div>
+        <div class="card-flower cf4"></div>
+
+        <h2>🌸 About Me</h2>
+        <p>
+            My name is <strong>Hillary Anne B. Romano</strong>, and I am a student taking BSIT Major in Cisco Networking. My college life has been a fun and meaningful journey because I learn new things everyday. At first, college felt a little scary because everything was new to me I thought I wouldn’t have any friends, close classmates, or anyone to talk to. I was really nervous on the first day of school as a 1st-year college student. But as time passed, I started to enjoy it. I met many people in my course, and they help me learn and grow. I’m thankful for my circle of friends, and we all vibe well. I’m thankful for Ivan, Sofia, Danna, Janelle, Micah, Andrei, and of course the whole block. I also enjoy our subjects because I am interested in computers, technology, and networks.
+        </p>
+        <p>
+            Studying Cisco Networking teaches me how devices connect, how networks work, and how important technology is in our daily lives there are times when the lessons are hard but I keep trying because I want to improve. I stay motivated by having a continuous learning mindset which helps me learn step by step I also practice problem-solving especially when we deal with technical lessons or coding tasks.
+        </p>
+        <p>
+            One of the things I enjoy most in college is working with classmates. Teamwork and collaboration make tasks easier and more fun I also use my creativity when making projects and presentations. I believe that everyday in college helps me grow, not only as a student but also as a person. I am excited to learn more and become better in the IT field.
+        </p>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="cute-card fade-in delay-2">
+        <div class="card-flower cf1"></div>
+        <div class="card-flower cf2"></div>
+        <div class="card-flower cf3"></div>
+        <div class="card-flower cf4"></div>
+
+        <h2>💗 My Skills</h2>
+        <ul class="w3-ul">
+            <li>Problem-Solving</li>
+            <li>Continuous Learning Mindset</li>
+            <li>Creativity</li>
+            <li>Python Basics</li>
+            <li>Teamwork & Collaboration</li>
+            <li>Cybersecurity Awareness</li>
+        </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="cute-card fade-in delay-3">
+        <div class="card-flower cf1"></div>
+        <div class="card-flower cf2"></div>
+        <div class="card-flower cf3"></div>
+        <div class="card-flower cf4"></div>
+
+        <h2>💌 Contact</h2>
+        <p>Email: <a href="mailto:anneromano2415@gmail.com">anneromano2415@gmail.com</a></p>
+        <p>Facebook: <a href="#">Hillary Anne Romano</a></p>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Hillary Anne B. Romano
+</footer>
+
+</body>
+</html>
